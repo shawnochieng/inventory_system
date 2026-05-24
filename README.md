@@ -15,7 +15,7 @@ This system separates backend resource management logic from administrative exec
 
 ---
 
-## 🚀 Local Deployment Instructions
+##  Local Deployment Instructions
 
 Follow these chronological terminal instructions to run the framework on your machine:
 
