@@ -1,7 +1,7 @@
 import sys
 import requests
 
-BASE_URL = "http://127.0.0"
+BASE_URL = "http://localhost:5000/inventory"
 
 def print_menu():
     print("\n=== Inventory Admin System Menu ===")
